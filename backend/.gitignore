@@ -1,0 +1,16 @@
+# node modules
+node_modules/
+
+# environment files
+.env
+
+# backend sensitive file
+backend/index.js
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
